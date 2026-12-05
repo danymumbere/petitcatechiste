@@ -10,8 +10,9 @@ button:active { transform: translateY(0); }
 
 /* Contenu */
 #main-content { background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); min-height: 400px; }
-#main-content > section, #main-content > div { display: none; }
-#main-content > div#home-view { display: block; }
+/* Suppression du display: none par défaut pour garantir la visibilité initiale */
+#main-content > section, #main-content > div { display: block; }
+/* On cache les sections sauf la première si nécessaire via JS */
 
 /* Quiz */
 #quiz-container { padding: 10px; }
