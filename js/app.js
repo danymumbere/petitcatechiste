@@ -12,7 +12,7 @@ const injectContent = () => {
                 <button id="nav-story">Histoires</button>
             </nav>
             <section id="main-content" data-feature="mobile-first-ui">
-                <div id="offline-status" data-feature="offline-mode" style="display:none; font-size: 0.8em; color: #666; margin-bottom: 10px;">Mode hors-ligne actif</div>
+                <div id="offline-status" data-feature="offline-mode" style="display:block; font-size: 0.8em; color: #27ae60; margin-bottom: 10px; font-weight: bold;">Mode hors-ligne actif (Données locales)</div>
                 <div id="home-view" style="display:block;">
                     <h1>Bienvenue sur PetitCatéchiste</h1>
                     <p>Apprendre la Bible en s'amusant.</p>
